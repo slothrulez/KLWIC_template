@@ -1,0 +1,21 @@
+# Core FastAPI framework for building the REST API
+fastapi>=0.115.0
+
+# ASGI web server to run the FastAPI application locally and in production
+uvicorn[standard]>=0.30.0
+
+# Environment variable loading from .env (keeps GEMINI_API_KEY backend-only)
+python-dotenv>=1.0.0
+
+# CSV parsing, cleaning, period comparisons, and aggregations
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Machine learning anomaly detection (Isolation Forest)
+scikit-learn>=1.5.0
+
+# Required by FastAPI for multipart/form-data CSV file uploads
+python-multipart>=0.0.9
+
+# HTTP client for backend-only Gemini API calls and FastAPI TestClient testing
+httpx>=0.27.0
